@@ -1,0 +1,8 @@
+{
+  "image": "mcr.microsoft.com/devcontainers/universal:2",
+  "features": {}
+}git clone https://github.com/nene504273/Monkey-D-Luffy-Bot-MD
+apt update && apt upgrade -y
+cd Monkey-D-Luffy-Bot-MD
+npm install
+npm start
